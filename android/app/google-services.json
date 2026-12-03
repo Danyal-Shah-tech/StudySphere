@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "415769002415",
+    "firebase_url": "https://myapp-1cb73-default-rtdb.firebaseio.com",
+    "project_id": "myapp-1cb73",
+    "storage_bucket": "myapp-1cb73.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415769002415:android:8b906f3624a476793f2f5a",
+        "android_client_info": {
+          "package_name": "com.example.study_sphere_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "415769002415-5ooti6hdpteogcr9veql8gsr9pv0ahis.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.study_sphere_1",
+            "certificate_hash": "739f085e28720c933585b5cc265453b3580c598a"
+          }
+        },
+        {
+          "client_id": "415769002415-vu5g5nq420rmtekdg23gkga8cauk4u0m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.study_sphere_1",
+            "certificate_hash": "d45e11edbf8772450562237e65e3a4e4ce575673"
+          }
+        },
+        {
+          "client_id": "415769002415-kg5pkdmvfi8vjuq7kar7cvpnoj32de72.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJwl-9khUNaPorhyxZyzYnYHFZVAD81_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "415769002415-kg5pkdmvfi8vjuq7kar7cvpnoj32de72.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "415769002415-knp6fk002jegii4861ebcavitosm4oqa.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.studySphere1"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
